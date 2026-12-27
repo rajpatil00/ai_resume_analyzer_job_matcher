@@ -1,3 +1,4 @@
+
 # TalentLens — AI Resume Analyzer & Job Matcher
 
 A Streamlit resume analysis app that extracts text from PDF resumes, compares resume text with a job description, identifies matching/missing skills, checks common resume sections, and exports a text report.
@@ -28,3 +29,7 @@ Use Render as a Python Web Service:
 
 ## Important
 The current version uses local text processing and TF-IDF similarity. It does not call an LLM, does not guarantee ATS scoring, and does not predict hiring outcomes. Skill detection is based on a built-in keyword list and can miss synonyms or skills not listed.
+
+
+# ai_resume_analyzer_job_matcher
+
